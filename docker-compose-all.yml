@@ -22,10 +22,10 @@ services:
   fastapi-backend:
     build: ./backend
     container_name: fastapi-admin
-    ports:
-      - "8000:8000"
     env_file:
       - ./backend/.env
+    ports:
+      - "8000:8000"
     volumes:
       - ./backend/upload:/root/backend/upload
       - ./backend/excel:/root/backend/excel

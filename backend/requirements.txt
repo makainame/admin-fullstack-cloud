@@ -2,7 +2,7 @@ fastapi
 uvicorn
 pymysql
 pyjwt
-passlib[bcrypt]
+bcrypt
 python-multipart
 python-dotenv
 pandas
